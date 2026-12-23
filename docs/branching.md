@@ -12,15 +12,6 @@ Create and switch to a new branch:
 
 ```bash
 git switch -c feature/branching
-## Branching as a Professional Practice
-
-
-## Example Commands
-
-Create and switch to a new branch:
-
-```bash
-git switch -c feature/branching
 ```
 
 List the available branches and see the current branch:
