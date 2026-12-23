@@ -4,7 +4,7 @@ A small handbook explaining Software Engineering Professional Practice,
 built together by our team using Git and GitHub.
 
 ## Team Members
-Team Members: Mohammed Telsem (contributer)
+Team Members: Mohammed Telsem (contributer),  Muluken Alebachew (Maintainer)
 
 ## Contents
 - [Introduction](docs/introduction.md)
