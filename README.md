@@ -5,6 +5,7 @@ built together by our team using Git and GitHub.
 
 ## Team Members
 
+- Member 4: melatkifle1016-tech (Contributor)
 - Mek-lu (Member 5 - Contributor)
 - Mohammed Telsem (Contributor)
 - Muluken Alebachew (Maintainer)
