@@ -4,7 +4,8 @@ A small handbook explaining Software Engineering Professional Practice,
 built together by our team using Git and GitHub.
 
 ## Team Members
-Team Members: Murtessa Alemu — Contributor, branching page
+
+Team Members: Muluken Alebachew (Maintainer), Murtessa Alemu — Contributor, branching page
 
 ## Contents
 - [Introduction](docs/introduction.md)
