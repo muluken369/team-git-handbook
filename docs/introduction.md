@@ -16,3 +16,7 @@ This handbook introduces the tools, methods, and practices used in professional 
 
 - `git status` — Shows the current state of the working directory and staging area.
 - `git log --oneline` — Displays the commit history in a compact, one-line format.
+
+## Key takeaway
+Software development needed structured engineering methods because early projects faced delays, high costs, errors, and difficulties managing complex systems.
+These methods help ensure software is reliable, efficient, maintainable, and delivered on time.
