@@ -76,4 +76,5 @@ git pull origin main
 
 ## Conclusion
 
-Pull Requests are an important part of software engineering teamwork. They help developers review each other's work, identify mistakes, share suggestions, and maintain software quality.
+Pull Requests are an important part of software engineering teamwork. They help developers review each other's work, identify mistakes, share suggestions, and maintain software quality.                             
+Pull Requests also provide a record of discussions and decisions made during software development.
