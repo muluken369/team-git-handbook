@@ -4,7 +4,7 @@ A small handbook explaining Software Engineering Professional Practice,
 built together by our team using Git and GitHub.
 
 ## Team Members
-Team Members: to be added
+ Team Members: Member 5 - Mek-lu
 
 ## Contents
 - [Introduction](docs/introduction.md)
